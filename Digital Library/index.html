@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Merciful Paradise Academy - Digital Library</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>📘 MERCIFUL PARADISE ACADEMY</h1>
+        <p>Digital Library for Grade 12 Web Design Project</p>
+    </header>
+
+    <main>
+        <div class="search-box">
+            <input type="text" id="searchInput" placeholder="Search by title, author, or subject...">
+        </div>
+        <div class="upload-form">
+            <h3>➕ Upload New Material</h3>
+            <input type="text" id="titleInput" placeholder="Title">
+            <input type="text" id="authorInput" placeholder="Author">
+            <input type="text" id="subjectInput" placeholder="Subject (e.g., Math, Science)">
+            <button onclick="addMaterial()">Upload</button>
+        </div>
+
+        <div id="materialsList" class="materials-list">
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
